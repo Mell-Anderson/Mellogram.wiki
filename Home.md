@@ -1,2 +1,2 @@
 
-Это игра основана на интересующие теме 2022 года, тоесть майнонгом, в ней очень мало деталей, из-за малого опыта в программировании. Ваша участь в игре обоснована лишь заработком, как минимум сейчас это так, можно покупать товары, даже если это бессмысленно но это возможно.
+This game is based on the topic of interest in 2022, i.e. minong, it has very few details, due to little experience in programming.  Your fate in the game is justified only by earnings, at least now it is so, you can buy goods, even if it is pointless, but it is possible.
